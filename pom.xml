@@ -25,7 +25,10 @@
 	</properties>
 
 	<dependencies>
-
+		<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-actuator</artifactId>
+</dependency>
 		<!-- Spring Web — REST controllers, embedded Tomcat -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
